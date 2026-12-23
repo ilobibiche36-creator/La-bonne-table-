@@ -9,9 +9,9 @@ window.RESTAURANT_CONFIG = {
   tagline: "La générosité du goût, le plaisir du partage.",
   description: "Restaurant chaleureux proposant des saveurs congolaises et internationales, préparées avec soin.",
   address: "[ADRESSE]",
-  phone: "",
-  whatsapp: "",
-  email: "",
+  phone: "+243896636125",
+  whatsapp: "243896636125",
+  email: "ilobibiche36@gmail.com",
   mapQuery: "[ADRESSE]",
   currency: {
     usdToCdf: 2800,
