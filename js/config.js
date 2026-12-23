@@ -19,13 +19,13 @@ window.RESTAURANT_CONFIG = {
     note: "Conversion indicative selon le taux configuré par le restaurant."
   },
   hours: [
-    { day: "Lundi", time: "À renseigner" },
-    { day: "Mardi", time: "À renseigner" },
-    { day: "Mercredi", time: "À renseigner" },
-    { day: "Jeudi", time: "À renseigner" },
-    { day: "Vendredi", time: "À renseigner" },
-    { day: "Samedi", time: "À renseigner" },
-    { day: "Dimanche", time: "À renseigner" }
+    { day: "Lundi", time: "9h30 à 18h00" },
+    { day: "Mardi", time: "9h30 à 18h00" },
+    { day: "Mercredi", time: "9h30 à 18h00" },
+    { day: "Jeudi", time: "9h30 à 18h00" },
+    { day: "Vendredi", time: "9h30 à 18h00" },
+    { day: "Samedi", time: "9h30 à 15h00" },
+    { day: "Dimanche", time: "fermé" }
   ],
   social: {
     facebook: "",
