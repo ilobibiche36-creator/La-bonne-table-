@@ -8,7 +8,7 @@ window.RESTAURANT_CONFIG = {
   name: "La Bonne Table",
   tagline: "La générosité du goût, le plaisir du partage.",
   description: "Restaurant chaleureux proposant des saveurs congolaises et internationales, préparées avec soin.",
-  address: "[ADRESSE]",
+  address: "[BOMA ROND POINT PÊCHEUR]",
   phone: "+243896636125",
   whatsapp: "243896636125",
   email: "ilobibiche36@gmail.com",
