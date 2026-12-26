@@ -1,0 +1,1 @@
+<script src="botpress.js"></script>
