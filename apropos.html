@@ -5,4 +5,19 @@
 <section class="section"><div class="container split"><div class="split-copy reveal"><span class="eyebrow">Qui sommes-nous ?</span><h2>La convivialité comme ingrédient essentiel.</h2><p>La Bonne Table est née d’une idée simple : faire de chaque repas un moment agréable. Notre cuisine s’inspire des traditions congolaises et des saveurs internationales pour proposer une expérience accessible, généreuse et accueillante.</p><p>Nous souhaitons que chacun se sente à sa place, que ce soit pour un déjeuner, un dîner en famille, une rencontre entre amis ou un repas professionnel.</p><p>Chaque détail compte : l’accueil, la préparation, la présentation et l’attention portée à vos envies.</p></div><div class="split-image reveal"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85" alt="Ambiance chaleureuse d'un restaurant" loading="lazy"></div></div></section>
 <section class="section section-cream"><div class="container"><div class="section-heading"><span class="eyebrow">Nos engagements</span><h2>Les valeurs qui nous rassemblent</h2></div><div class="service-grid"><article class="service-card reveal"><span class="service-icon">✧</span><h3>Qualité</h3><p>Nous accordons de l’importance au choix des ingrédients et au soin apporté à chaque préparation.</p></article><article class="service-card reveal"><span class="service-icon">♡</span><h3>Hospitalité</h3><p>Nous voulons vous offrir un accueil respectueux, simple et chaleureux à chaque visite.</p></article><article class="service-card reveal"><span class="service-icon">♨</span><h3>Authenticité</h3><p>Nos propositions mettent à l’honneur des recettes congolaises et des inspirations venues d’ailleurs.</p></article><article class="service-card reveal"><span class="service-icon">◉</span><h3>Partage</h3><p>Un repas est encore meilleur lorsqu’il se vit ensemble, dans la bonne humeur.</p></article></div></div></section>
 <section class="section"><div class="container split"><div class="split-image reveal"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1100&q=85" alt="Chef préparant un plat en cuisine" loading="lazy"></div><div class="split-copy reveal"><span class="eyebrow">Une équipe à votre écoute</span><h2>Le soin du détail, du premier bonjour à la dernière bouchée.</h2><p>En salle comme en cuisine, chaque rôle contribue à votre expérience. Notre équipe met son énergie au service de plats bien préparés et d’un moment agréable.</p><p>Vous préparez une occasion particulière ou avez une demande spécifique ? Parlez-nous de votre projet : nous étudierons ensemble la meilleure façon de vous accueillir.</p><a class="button button-primary" href="contact.html">Parler avec notre équipe</a></div></div></section>
-</main><div id="site-footer"></div></body></html>
+</main><div id="site-footer"></div><link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+
+<script>
+fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/e24146da-356e-4d93-92eb-16dbd20190eb/config")
+.then((res) => res.json())
+.then(({ webchat }) =>
+  VdkEdgeWebchat.mount({
+    ...webchat,
+    mode: "bubble",
+    baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+    botId: "e24146da-356e-4d93-92eb-16dbd20190eb"
+  })
+);
+</script></body></html>
